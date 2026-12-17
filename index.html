@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TazaAba: air in Karakol and Cholpon-Ata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TazaAba</h1>
+    <p>Is it safe to go outside in Karakol and Cholpon-Ata?</p>
+  </header>
+  <main>
+    <section>
+      <h2>Report the air</h2>
+      <form id="form" novalidate>
+        <label for="district">District</label>
+        <select id="district"></select>
+        <label for="aqi">AQI (0-500)</label>
+        <input id="aqi" type="number" min="0" max="500" inputmode="numeric">
+        <label for="comment">Comment</label>
+        <input id="comment" type="text" maxlength="200">
+        <button id="save">Save report</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Districts, cleanest first</h2>
+      <ul id="districts"></ul>
+    </section>
+    <section class="wide">
+      <h2>All reports</h2>
+      <p id="state" role="status">Loading reports…</p>
+      <ul id="reports"></ul>
+    </section>
+  </main>
+  <footer>TazaAba. Made by Ismayil Koilubaev</footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
