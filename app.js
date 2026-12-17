@@ -1,6 +1,6 @@
 // Paste your Project URL and publishable (anon) key here
-const SUPABASE_URL = "PASTE_PROJECT_URL";
-const SUPABASE_KEY = "PASTE_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://hojnhqirzskndkxoctlq.supabase.co";
+const SUPABASE_KEY = "sb_publishable_Pvh_jVFHw_9ZK3ZdEUe53w_kwY-Lnc3";
 
 const DISTRICTS = [
   "Karakol: Center", "Karakol: Voskhod", "Karakol: Pristan",
